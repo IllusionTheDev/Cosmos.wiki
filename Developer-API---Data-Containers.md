@@ -12,7 +12,7 @@ CosmosDataContainer defaultContainer = containerRegistry.getDefaultContainer();
 CosmosDataContainer mongoContainer = containerRegistry.getContainer("mongo"); // This will return null if your mongo credentials are invalid.
 ```
 
-# How can I fetch/store a template?
+## How can I fetch/store a template?
 Each template should be managed with an identifier, which is set when you're storing the template.
 
 Given you have the identifier, you can just fetch the template through the container itself.
