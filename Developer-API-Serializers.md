@@ -37,3 +37,4 @@ Making a serializer requires the creation of a few classes:
 - The templated area instance that's returned by the serializer ([Example](https://github.com/IllusionTheDev/Cosmos/blob/master/Cosmos-Plugin/src/main/java/me/illusion/cosmos/template/impl/SchematicTemplatedArea.java))
 - The pasted area class that extends the TemplatedArea class, containing methods to reverse the pasting process ([Example](https://github.com/IllusionTheDev/Cosmos/blob/master/Cosmos-Plugin/src/main/java/me/illusion/cosmos/template/impl/SchematicPastedArea.java))
 
+Once that's done, just register it.
